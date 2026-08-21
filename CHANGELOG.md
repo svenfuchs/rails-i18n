@@ -1,5 +1,6 @@
 ## Unreleased
 - Fix constant resolution failure in Welsh pluralization rule
+- English (en-AU, en-CY, en-NZ): Use slashes in the default date formats
 
 ## 8.1.2 (2026-12-04)
 - Traditional Chinese (zh-TW): Restore `number.format.round_mode` to `default`; the translated value made every number helper raise `ArgumentError: invalid rounding mode`
