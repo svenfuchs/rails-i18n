@@ -14,7 +14,7 @@ he:
     - ו
     - ש
     abbr_month_names:
-    - 
+    -
     - ינו
     - פבר
     - מרץ
@@ -40,7 +40,7 @@ he:
       long: "%e ב%B, %Y"
       short: "%e %b"
     month_names:
-    - 
+    -
     - ינואר
     - פברואר
     - מרץ
@@ -61,39 +61,50 @@ he:
     distance_in_words:
       about_x_hours:
         one: בערך שעה אחת
+        two: בערך שעתיים
         other: בערך %{count} שעות
       about_x_months:
         one: בערך חודש אחד
+        two: בערך חודשיים
         other: בערך %{count} חודשים
       about_x_years:
         one: בערך שנה אחת
+        two: בערך שנתיים
         other: בערך %{count} שנים
       almost_x_years:
         one: כמעט שנה
+        two: כמעט שנתיים
         other: כמעט %{count} שנים
       half_a_minute: חצי דקה
       less_than_x_seconds:
         zero: פחות משניה אחת
         one: פחות משניה אחת
+        two: פחות מ- %{count} שניות
         other: פחות מ- %{count} שניות
       less_than_x_minutes:
         zero: פחות מדקה אחת
         one: פחות מדקה אחת
+        two: פחות מ- %{count} דקות
         other: פחות מ- %{count} דקות
       over_x_years:
         one: מעל שנה אחת
+        two: מעל שנתיים
         other: מעל %{count} שנים
       x_seconds:
         one: שניה אחת
+        two: "%{count} שניות"
         other: "%{count} שניות"
       x_minutes:
         one: דקה אחת
+        two: "%{count} דקות"
         other: "%{count} דקות"
       x_days:
         one: יום אחד
+        two: יומיים
         other: "%{count} ימים"
       x_months:
         one: חודש אחד
+        two: חודשיים
         other: "%{count} חודשים"
     prompts:
       second: שניות
@@ -129,6 +140,7 @@ he:
       body: 'אנא בדוק את השדות הבאים:'
       header:
         one: 'לא ניתן לשמור את ה%{model}: שגיאה אחת'
+        two: 'לא ניתן לשמור את ה%{model}: %{count} שגיאות.'
         other: 'לא ניתן לשמור את ה%{model}: %{count} שגיאות.'
   helpers:
     select:
@@ -173,6 +185,7 @@ he:
         units:
           byte:
             one: בייט
+            two: בתים
             other: בתים
           gb: ג'יגה-בייט
           kb: קילו-בייט

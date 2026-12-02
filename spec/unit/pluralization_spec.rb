@@ -112,6 +112,7 @@ describe 'Pluralization rule for' do
 
   describe 'Hebrew', :locale => :he do
     it_behaves_like 'an ordinary pluralization rule'
+    it_behaves_like 'one-two-other forms language'
   end
 
   describe 'Hindi', :locale => :hi do
