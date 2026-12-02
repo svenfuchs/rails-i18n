@@ -38,6 +38,7 @@
 - Add missing require of `bigdecimal/util` before use of `Numeric#to_d` in one/few/other rule used for `bs`, `hr` and `sr` #1188
 - Icelandic (is): Pluralize 21, 31, 101, … as `one`, like 1 (CLDR)
 - Macedonian (mk): Pluralize 111, 211, 1011, … as `other`, like 11 (CLDR)
+- Romanian (ro): Add "de" to `other` plural forms ("20 de zile"), pluralize fractions as `few` (CLDR), and fix swapped `even`/`odd` messages
 
 ## 8.1.0 (2025-11-24)
 

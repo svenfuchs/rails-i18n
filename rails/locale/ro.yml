@@ -14,7 +14,7 @@ ro:
     - vin
     - sâm
     abbr_month_names:
-    - 
+    -
     - ian
     - feb
     - mar
@@ -40,7 +40,7 @@ ro:
       long: "%d %B %Y"
       short: "%d %b"
     month_names:
-    - 
+    -
     - ianuarie
     - februarie
     - martie
@@ -62,48 +62,48 @@ ro:
       about_x_hours:
         one: aproximativ o oră
         few: aproximativ %{count} ore
-        other: aproximativ %{count} ore
+        other: aproximativ %{count} de ore
       about_x_months:
         one: aproximativ o lună
         few: aproximativ %{count} luni
-        other: aproximativ %{count} luni
+        other: aproximativ %{count} de luni
       about_x_years:
         one: aproximativ un an
         few: aproximativ %{count} ani
-        other: aproximativ %{count} ani
+        other: aproximativ %{count} de ani
       almost_x_years:
         one: aproape %{count} an
         few: aproape %{count} ani
-        other: aproape %{count} ani
+        other: aproape %{count} de ani
       half_a_minute: jumătate de minut
       less_than_x_seconds:
         one: mai puțin de o secundă
         few: mai puțin de %{count} secunde
-        other: mai puțin de %{count} secunde
+        other: mai puțin de %{count} de secunde
       less_than_x_minutes:
         one: mai puțin de un minut
         few: mai puțin de %{count} minute
-        other: mai puțin de %{count} minute
+        other: mai puțin de %{count} de minute
       over_x_years:
         one: mai mult de un an
         few: mai mult de %{count} ani
-        other: mai mult de %{count} ani
+        other: mai mult de %{count} de ani
       x_seconds:
         one: "%{count} secundă"
         few: "%{count} secunde"
-        other: "%{count} secunde"
+        other: "%{count} de secunde"
       x_minutes:
         one: "%{count} minut"
         few: "%{count} minute"
-        other: "%{count} minute"
+        other: "%{count} de minute"
       x_days:
         one: "%{count} zi"
         few: "%{count} zile"
-        other: "%{count} zile"
+        other: "%{count} de zile"
       x_months:
         one: "%{count} lună"
         few: "%{count} luni"
-        other: "%{count} luni"
+        other: "%{count} de luni"
     prompts:
       second: secunda
       minute: minutul
@@ -119,7 +119,7 @@ ro:
       confirmation: nu este confirmat
       empty: nu poate fi necompletat
       equal_to: trebuie să fie egal cu %{count}
-      even: trebuie să fie impar
+      even: trebuie să fie par
       exclusion: este rezervat
       greater_than: trebuie să fie mai mare decât %{count}
       greater_than_or_equal_to: trebuie să fie mai mare sau egal cu %{count}
@@ -128,8 +128,8 @@ ro:
       less_than: trebuie să fie mai mic decât %{count}
       less_than_or_equal_to: trebuie să fie mai mic sau egal cu %{count}
       not_a_number: nu este un număr
-      not_an_integer: trebuie să fie un mumăr întreg
-      odd: trebuie să fie par
+      not_an_integer: trebuie să fie un număr întreg
+      odd: trebuie să fie impar
       taken: este deja folosit
       too_long: este prea lung (se pot folosi maximum %{count} caractere)
       too_short: este prea scurt (minimum de caractere este %{count})
@@ -139,7 +139,7 @@ ro:
       header:
         one: 'Nu am putut salva acest %{model}: o eroare'
         few: 'Nu am putut salva acest %{model}: %{count} erori.'
-        other: 'Nu am putut salva acest %{model}: %{count} erori.'
+        other: 'Nu am putut salva acest %{model}: %{count} de erori.'
   helpers:
     select:
       prompt: Alegeți
