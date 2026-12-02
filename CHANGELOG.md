@@ -1,5 +1,6 @@
 ## Unreleased
 
+- Hebrew (he): Pluralize 2 as `two`, as in CLDR, and use the dual forms (e.g. `יומיים`, `שנתיים`)
 - Luxembourgish (lb), Dzongkha (dz): Fix `date.order` to use `:year`, `:month` and `:day`, so `date_select` no longer raises
 - Fix incorrect `ja.number.currency.format.negative_format` definition
 - Polish (pl): Keep both decimals in currency amounts
