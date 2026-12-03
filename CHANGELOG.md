@@ -1,4 +1,5 @@
 ## Unreleased
+- Traditional Chinese (zh-TW): Restore `number.format.round_mode` to `default`; the translated value made every number helper raise `ArgumentError: invalid rounding mode`
 
 ## 8.1.1 (2026-12-03)
 - Luxembourgish (lb), Dzongkha (dz): Fix `date.order` to use `:year`, `:month` and `:day`, so `date_select` no longer raises
