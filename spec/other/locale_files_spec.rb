@@ -2,6 +2,7 @@
 
 require 'thor'
 require 'yaml'
+require 'bigdecimal'
 require 'spec_helper'
 require_relative '../../rails/test/lib/check_locales.rb'
 
@@ -23,6 +24,23 @@ describe "Locale files" do
     invalid = Dir[File.expand_path('../../../rails/locale/*.yml', __FILE__)].select do |file|
       order = YAML.unsafe_load_file(file).values.first.dig('date', 'order')
       order && order.map(&:to_sym).sort != [:day, :month, :year]
+    end
+    expect(invalid.map { |file| File.basename(file) }).to be_empty
+  end
+
+  # number.format.round_mode is passed to BigDecimal#round, which raises on
+  # anything but its own mode names, so it must never be translated
+  it "number.format.round_mode should be a BigDecimal rounding mode" do
+    invalid = Dir[File.expand_path('../../../rails/locale/*.yml', __FILE__)].select do |file|
+      mode = YAML.unsafe_load_file(file).values.first.dig('number', 'format', 'round_mode')
+      next false unless mode
+
+      begin
+        BigDecimal('1.5').round(0, mode.to_sym)
+        false
+      rescue ArgumentError
+        true
+      end
     end
     expect(invalid.map { |file| File.basename(file) }).to be_empty
   end
