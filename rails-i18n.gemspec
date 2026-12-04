@@ -1,7 +1,7 @@
 Gem::Specification.new do |s|
   s.platform     = Gem::Platform::RUBY
   s.name         = "rails-i18n"
-  s.version      = "8.1.1"
+  s.version      = "8.1.2"
   s.authors      = ["Rails I18n Group"]
   s.email        = "rails-i18n@googlegroups.com"
   s.homepage     = "https://github.com/svenfuchs/rails-i18n"

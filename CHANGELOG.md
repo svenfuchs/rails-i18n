@@ -1,4 +1,6 @@
 ## Unreleased
+
+## 8.1.2 (2026-12-04)
 - Traditional Chinese (zh-TW): Restore `number.format.round_mode` to `default`; the translated value made every number helper raise `ArgumentError: invalid rounding mode`
 
 ## 8.1.1 (2026-12-03)
