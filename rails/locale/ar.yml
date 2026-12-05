@@ -152,7 +152,7 @@ ar:
     messages:
       accepted: يجب أن تقبل %{attribute}
       blank: لا يمكن أن يكون محتوى %{attribute} فارغاً
-      confirmation: محتوى %{attribute} لا يتوافق مع %{attribute}
+      confirmation: تأكيد %{attribute} لا يطابق القيمة الأصلية
       empty: لا يمكن أن يكون محتوى %{attribute} فارغاً
       equal_to: يجب أن يساوي طول %{attribute} %{count}
       even: يجب أن يكون عدد %{attribute} زوجياً
