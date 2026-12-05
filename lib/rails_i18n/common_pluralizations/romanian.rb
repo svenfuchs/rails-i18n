@@ -11,7 +11,7 @@ module RailsI18n
 
           if n == 1
             :one
-          elsif n == 0 || FROM_1_TO_19.include?(n % 100)
+          elsif n == 0 || n % 1 != 0 || FROM_1_TO_19.include?(n % 100)
             :few
           else
             :other
