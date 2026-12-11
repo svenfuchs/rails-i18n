@@ -155,11 +155,11 @@ kn:
       decimal_units:
         format: "%n %u"
         units:
-          billion: ಲಕ್ಷಕೋಟಿ
+          billion: ಶತಕೋಟಿ
           million: ದಶಲಕ್ಷ
           quadrillion: ಪದ್ಮ
           thousand: ಸಾವಿರ
-          trillion: ನೀಲ್
+          trillion: ಲಕ್ಷಕೋಟಿ
           unit: ''
       format:
         delimiter: ''

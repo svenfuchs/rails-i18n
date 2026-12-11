@@ -1,4 +1,5 @@
 ## Unreleased
+- Hindi (hi, hi-IN), Kannada (kn): Fix the number units for million, billion, trillion and quadrillion, some of which were off by a factor of 10 or more
 
 ## 8.1.2 (2026-12-04)
 - Traditional Chinese (zh-TW): Restore `number.format.round_mode` to `default`; the translated value made every number helper raise `ArgumentError: invalid rounding mode`
