@@ -1,3 +1,3 @@
-require 'rails_i18n/common_pluralizations/other'
+require 'rails_i18n/common_pluralizations/one_with_zero_other'
 
-::RailsI18n::Pluralization::Other.with_locale(:fa)
+::RailsI18n::Pluralization::OneWithZeroOther.with_locale(:fa)
