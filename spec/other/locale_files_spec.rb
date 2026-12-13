@@ -45,4 +45,16 @@ describe "Locale files" do
     expect(invalid.map { |file| File.basename(file) }).to be_empty
   end
 
+  # number.currency, number.percentage, number.precision and number.human fall
+  # back to number.format, so a locale should write the decimal separator the
+  # same way in all of them
+  it "number formats should all use the same decimal separator" do
+    invalid = Dir[File.expand_path('../../../rails/locale/*.yml', __FILE__)].select do |file|
+      number = YAML.unsafe_load_file(file).values.first['number'] || {}
+      formats = [number['format']] + number.values.map { |value| value['format'] if value.is_a?(Hash) }
+      formats.grep(Hash).map { |format| format['separator'] }.compact.uniq.size > 1
+    end
+    expect(invalid.map { |file| File.basename(file) }).to be_empty
+  end
+
 end
