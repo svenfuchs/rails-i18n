@@ -271,7 +271,7 @@ describe 'Pluralization rule for' do
   # http://unicode.org/cldr/trac/ticket/4187
   describe 'Persian', :locale => :fa do
     it_behaves_like 'an ordinary pluralization rule'
-    it_behaves_like 'one(with zero)-other forms language'
+    it_behaves_like 'other form language'
   end
 
   describe 'Polish', :locale => :pl do

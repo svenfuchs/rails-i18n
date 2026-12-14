@@ -1,5 +1,5 @@
 ## Unreleased
-- Persian (fa), Kannada (kn): Pluralize 0 and 1 as `one` (CLDR), so the existing `one` translations are used
+- Kannada (kn): Pluralize 0 and 1 as `one` (CLDR), and show the count in the `one` forms of `distance_in_words`, so 1 day reads "1 ದಿನ" instead of "1 ದಿನಗಳು"
 
 ## 8.1.2 (2026-12-04)
 - Traditional Chinese (zh-TW): Restore `number.format.round_mode` to `default`; the translated value made every number helper raise `ArgumentError: invalid rounding mode`
