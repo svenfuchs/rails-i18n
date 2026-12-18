@@ -60,27 +60,27 @@ hi-IN:
   datetime:
     distance_in_words:
       about_x_hours:
-        one: लग - भग एक घंटा
-        other: लग - भग %{count} घंटा
+        one: लगभग एक घंटा
+        other: लगभग %{count} घंटे
       about_x_months:
-        one: लग - भग %{count} महीना
-        other: लग - भग %{count} महीना
+        one: लगभग %{count} महीना
+        other: लगभग %{count} महीने
       about_x_years:
-        one: लग - भग %{count} साल
-        other: लग - भग %{count} साल
+        one: लगभग %{count} साल
+        other: लगभग %{count} साल
       almost_x_years:
-        one: लग - भग एक साल
-        other: लग - भग %{count} साल
-      half_a_minute: एक आधा मिनट
+        one: लगभग एक साल
+        other: लगभग %{count} साल
+      half_a_minute: आधा मिनट
       less_than_x_seconds:
         one: एक सेकंड से कम
-        other: "%{count}  सेकंड से कम"
+        other: "%{count} सेकंड से कम"
       less_than_x_minutes:
         one: एक मिनट से कम
         other: "%{count} मिनट से कम"
       over_x_years:
-        one: एक साल के ऊपर
-        other: "%{count} साल के ऊपर"
+        one: एक साल से अधिक
+        other: "%{count} साल से अधिक"
       x_seconds:
         one: एक सेकंड
         other: "%{count} सेकंड"
@@ -92,10 +92,10 @@ hi-IN:
         other: "%{count} दिन"
       x_months:
         one: एक महीना
-        other: "%{count} महीना"
+        other: "%{count} महीने"
     prompts:
       second: सेकंड
-      minute: क्षण
+      minute: मिनट
       hour: घंटा
       day: दिन
       month: माह
@@ -103,11 +103,11 @@ hi-IN:
   errors:
     format: "%{attribute} %{message}"
     messages:
-      accepted: होना स्वीकार किया जाना आवश्यक
-      blank: खाली नहीं किया जा सकता
+      accepted: स्वीकार किया जाना चाहिए
+      blank: खाली नहीं हो सकता
       confirmation: पुष्टिकरण मेल नहीं खाता
-      empty: खाली नहीं किया जा सकता
-      equal_to: "%{count} के लिए बराबर होना चाहिए"
+      empty: खाली नहीं हो सकता
+      equal_to: "%{count} के बराबर होना चाहिए"
       even: सम होना चाहिए
       exclusion: आरक्षित है
       greater_than: "%{count} से अधिक होना चाहिए"
@@ -120,21 +120,21 @@ hi-IN:
       not_an_integer: एक पूर्णांक होना चाहिए
       odd: विषम होना चाहिए
       taken: पहले ही ले लिया गया है
-      too_long: बहुत लंबा है (अधिकतम %{count} अक्षरों है)
-      too_short: बहुत छोटा है (न्यूनतम %{count} अक्षरों है)
-      wrong_length: गलत लंबाई है (%{count} वर्ण वाले होने चाहिए)
+      too_long: बहुत लंबा है (अधिकतम %{count} अक्षर)
+      too_short: बहुत छोटा है (न्यूनतम %{count} अक्षर)
+      wrong_length: गलत लंबाई है (%{count} अक्षर होने चाहिए)
     template:
-      body: 'वहाँ निम्नलिखित क्षेत्रों के साथ समस्याओं रहे थे:'
+      body: 'निम्नलिखित फ़ील्ड में समस्याएँ थीं:'
       header:
-        one: एक त्रुटि सहेजे जाने से इस %{model} को निषिद्ध
-        other: "%{count} त्रुटियों को सहेजे जाने से इस %{model} निषिद्ध"
+        one: "एक त्रुटि के कारण यह %{model} सहेजा नहीं जा सका"
+        other: "%{count} त्रुटियों के कारण यह %{model} सहेजा नहीं जा सका"
   helpers:
     select:
       prompt: कृपया चुनें
     submit:
-      create: बनाएँ %{model}
-      submit: सहेजें %{model}
-      update: अद्यतन %{model}
+      create: "%{model} बनाएँ"
+      submit: "%{model} सहेजें"
+      update: "%{model} अपडेट करें"
   number:
     currency:
       format:
