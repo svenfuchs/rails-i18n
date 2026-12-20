@@ -1,4 +1,5 @@
 ## Unreleased
+- Arabic (ar): Mention the field name only once in `errors.messages.confirmation`
 - Fix constant resolution failure in Welsh pluralization rule
 
 ## 8.1.2 (2026-12-04)
