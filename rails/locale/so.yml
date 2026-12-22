@@ -1,0 +1,224 @@
+---
+so:
+  activerecord:
+    errors:
+      messages:
+        record_invalid: 'Xaqiijintu way fashilantay: %{errors}'
+        restrict_dependent_destroy:
+          has_one: Lama tirtiri karo diiwaankan sababtoo ah waxaa ku tiirsan %{record}
+          has_many: Lama tirtiri karo diiwaankan sababtoo ah waxaa ku tiirsan diiwaanno
+            kale oo ah %{record}
+  date:
+    abbr_day_names:
+    - Axd
+    - Isn
+    - Tldo
+    - Arbc
+    - Khms
+    - Jmc
+    - Sbti
+    abbr_month_names:
+    -
+    - Jan
+    - Feb
+    - Mar
+    - Abr
+    - May
+    - Jun
+    - Lul
+    - Ogs
+    - Seb
+    - Okt
+    - Nof
+    - Dis
+    day_names:
+    - Axad
+    - Isniin
+    - Talaado
+    - Arbaco
+    - Khamiis
+    - Jimco
+    - Sabti
+    formats:
+      default: "%d/%m/%Y"
+      long: "%B %-d, %Y"
+      short: "%-d %b"
+    month_names:
+    -
+    - Janaayo
+    - Febraayo
+    - Maarso
+    - Abriil
+    - Maayo
+    - Juun
+    - Luulyo
+    - Agosto
+    - Sebtembar
+    - Oktoobar
+    - Noofeembar
+    - Diseembar
+    order:
+    - :day
+    - :month
+    - :year
+  datetime:
+    distance_in_words:
+      about_x_hours:
+        one: qiyaastii %{count} saacad
+        other: qiyaastii %{count} saacadood
+      about_x_months:
+        one: qiyaastii %{count} bil
+        other: qiyaastii %{count} bilood
+      about_x_years:
+        one: qiyaastii %{count} sannad
+        other: qiyaastii %{count} sannadood
+      almost_x_years:
+        one: ku dhowaad %{count} sannad
+        other: ku dhowaad %{count} sannadood
+      half_a_minute: nus daqiiqo
+      less_than_x_seconds:
+        one: wax ka yar %{count} ilbiriqsi
+        other: wax ka yar %{count} ilbiriqsi
+      less_than_x_minutes:
+        one: wax ka yar hal daqiiqo
+        other: wax ka yar %{count} daqiiqo
+      over_x_years:
+        one: in ka badan %{count} sannad
+        other: in ka badan %{count} sannadood
+      x_seconds:
+        one: "%{count} ilbiriqsi"
+        other: "%{count} ilbiriqsi"
+      x_minutes:
+        one: "%{count} daqiiqad"
+        other: "%{count} daqiiqo"
+      x_days:
+        one: "%{count} maalin"
+        other: "%{count} maalmood"
+      x_months:
+        one: "%{count} bil"
+        other: "%{count} bilood"
+      x_years:
+        one: "%{count} sannad"
+        other: "%{count} sannadood"
+    prompts:
+      second: Ilbiriqsi
+      minute: Daqiiqad
+      hour: Saacad
+      day: Maalin
+      month: Bil
+      year: Sannad
+    relative:
+      future: "%{time} ka dib"
+      past: "%{time} ka hor"
+  errors:
+    format: "%{attribute} %{message}"
+    messages:
+      accepted: waa in la aqbalo
+      blank: lama bannayn karo
+      confirmation: kuma dhigma %{attribute}
+      empty: ma noqon karo mid madhan
+      equal_to: waa inuu la mid yahay %{count}
+      even: waa inuu noqdaa tiro dhaban
+      exclusion: waa la sii xafiday
+      greater_than: waa inuu ka weyn yahay %{count}
+      greater_than_or_equal_to: waa inuu ka weyn yahay ama la mid yahay %{count}
+      in: waa inuu ku jiraa %{count}
+      inclusion: kuma jiro liiska xulashooyinka
+      invalid: sax ma aha
+      less_than: waa inuu ka yar yahay %{count}
+      less_than_or_equal_to: waa inuu ka yar yahay ama la mid yahay %{count}
+      model_invalid: 'Xaqiijintu way fashilantay: %{errors}'
+      not_a_number: ma aha tiro
+      not_an_integer: waa inuu noqdaa tiro dhan
+      odd: waa inuu noqdaa tiro kisi
+      other_than: waa inuu ka duwan yahay %{count}
+      password_too_long: aad buu u dheer yahay
+      present: waa in la banneeyaa
+      required: waa loo baahan yahay
+      taken: hore ayaa loo isticmaalay
+      too_long:
+        one: kama badnaan karo %{count} xaraf
+        other: kama badnaan karo %{count} xaraf
+      too_short:
+        one: waa inuu ka koobnaadaa ugu yaraan %{count} xaraf
+        other: waa inuu ka koobnaadaa ugu yaraan %{count} xaraf
+      wrong_length:
+        one: waa inuu ka koobnaadaa %{count} xaraf oo keliya
+        other: waa inuu ka koobnaadaa %{count} xaraf oo keliya
+    template:
+      body: 'Waxaa dhibaatooyin ka jira goobahan:'
+      header:
+        one: "%{count} khalad ayaa hor istaagay kaydinta %{model}"
+        other: "%{count} khalad ayaa hor istaagay kaydinta %{model}"
+  helpers:
+    select:
+      prompt: Fadlan dooro
+    submit:
+      create: Abuur %{model}
+      submit: Kaydi %{model}
+      update: Cusboonaysii %{model}
+  number:
+    currency:
+      format:
+        delimiter: ","
+        format: "%u %n"
+        negative_format: "-%u %n"
+        precision: 2
+        separator: "."
+        significant: false
+        strip_insignificant_zeros: false
+        unit: S
+    format:
+      delimiter: ","
+      precision: 3
+      round_mode: default
+      separator: "."
+      significant: false
+      strip_insignificant_zeros: false
+    human:
+      decimal_units:
+        format: "%n %u"
+        units:
+          billion: bilyan
+          million: milyan
+          quadrillion: kun tirilyan
+          thousand: kun
+          trillion: tirilyan
+          unit: ''
+      format:
+        delimiter: ''
+        precision: 3
+        significant: true
+        strip_insignificant_zeros: true
+      storage_units:
+        format: "%n %u"
+        units:
+          byte:
+            one: beyt
+            other: beyt
+          eb: EB
+          gb: GB
+          kb: KB
+          mb: MB
+          pb: PB
+          tb: TB
+          zb: ZB
+    percentage:
+      format:
+        delimiter: ''
+        format: "%n%"
+    precision:
+      format:
+        delimiter: ''
+  support:
+    array:
+      last_word_connector: " iyo "
+      two_words_connector: " iyo "
+      words_connector: ", "
+  time:
+    am: GH
+    formats:
+      default: "%a, %d %b %Y %-I:%M:%S %p %z"
+      long: "%B %-d, %Y ee %-I:%M %p"
+      short: "%-d %b %-I:%M %p"
+    pm: GD
