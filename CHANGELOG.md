@@ -1,4 +1,5 @@
 ## Unreleased
+- Add Somali (so) locale and pluralization rule
 - Fix constant resolution failure in Welsh pluralization rule
 
 ## 8.1.2 (2026-12-04)

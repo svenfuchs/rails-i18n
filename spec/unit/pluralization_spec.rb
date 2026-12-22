@@ -422,6 +422,11 @@ describe 'Pluralization rule for' do
     end
   end
 
+  describe 'Somali', :locale => :so do
+    it_behaves_like 'an ordinary pluralization rule'
+    it_behaves_like 'one-other forms language'
+  end
+
   describe 'Tagalog', :locale => :tl do
     it_behaves_like 'an ordinary pluralization rule'
     it_behaves_like 'one(with zero)-other forms language'
