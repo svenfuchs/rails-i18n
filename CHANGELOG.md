@@ -1,5 +1,6 @@
 ## Unreleased
 - Fix constant resolution failure in Welsh pluralization rule
+- Malayalam (ml): Fix the empty percentage format, which made `number_to_percentage` return an empty string
 
 ## 8.1.2 (2026-12-04)
 - Traditional Chinese (zh-TW): Restore `number.format.round_mode` to `default`; the translated value made every number helper raise `ArgumentError: invalid rounding mode`
