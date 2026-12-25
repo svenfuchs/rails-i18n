@@ -1,5 +1,6 @@
 ## Unreleased
 - Fix constant resolution failure in Welsh pluralization rule
+- Vietnamese (vi): Add missing keys (`datetime.distance_in_words.x_years`, `datetime.relative`, `errors.messages.in`, `errors.messages.password_too_long`, `number.currency.format.negative_format`, `number.format.round_mode`, storage units) and name the other attribute in `errors.messages.confirmation`
 
 ## 8.1.2 (2026-12-04)
 - Traditional Chinese (zh-TW): Restore `number.format.round_mode` to `default`; the translated value made every number helper raise `ArgumentError: invalid rounding mode`
