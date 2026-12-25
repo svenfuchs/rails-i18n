@@ -32,6 +32,7 @@
 - Hindi (hi-IN): Fix grammatical errors and improve translations
 - Kannada (kn): Pluralize 0 and 1 as `one` (CLDR), and show the count in the `one` forms of `distance_in_words`, so 1 day reads "1 ದಿನ" instead of "1 ದಿನಗಳು"
 - Russian (ru): Add the missing password_too_long validation message
+- Vietnamese (vi): Add missing keys (`datetime.distance_in_words.x_years`, `datetime.relative`, `errors.messages.in`, `errors.messages.password_too_long`, `number.currency.format.negative_format`, `number.format.round_mode`, storage units) and name the other attribute in `errors.messages.confirmation`
 
 ## 8.1.2 (2026-12-04)
 - Traditional Chinese (zh-TW): Restore `number.format.round_mode` to `default`; the translated value made every number helper raise `ArgumentError: invalid rounding mode`
