@@ -15,6 +15,7 @@
 - Norwegian Bokmål (nb): Put a space before the percent sign
 - Norwegian Nynorsk (nn): Put a space before the percent sign
 - Occitan (oc): Fix the percentage format, written as its delimiter, and put a space before the percent sign
+- Occitan (oc): Replace the narrow non-breaking spaces before colons with regular spaces
 - Romanian (ro): Put a space before the percent sign
 - Russian (ru): Put a space before the percent sign
 - Slovak (sk): Put a space before the percent sign

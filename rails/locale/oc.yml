@@ -3,7 +3,7 @@ oc:
   activerecord:
     errors:
       messages:
-        record_invalid: La validacion a fracassat : %{errors}
+        record_invalid: 'La validacion a fracassat : %{errors}'
         restrict_dependent_destroy:
           has_one: Podètz pas suprimir l’enregistrament perque i a una dependéncia
           has_many: Podètz pas suprimir l’enregistrament perque i a %{record} dependéncias
@@ -122,7 +122,7 @@ oc:
       invalid: es pas valid
       less_than: deu èsser inferior a %{count}
       less_than_or_equal_to: deu èsser inferior o egal a %{count}
-      model_invalid: Validacion fracassada : %{errors}
+      model_invalid: 'Validacion fracassada : %{errors}'
       not_a_number: es pas un nombre
       not_an_integer: deu èsser un nombre entièr
       odd: deu èsser un nombre impar
@@ -140,7 +140,7 @@ oc:
         one: a pas la bona longor (un caractèr solament)
         other: a pas la bona longor (%{count} caractèrs exactament)
     template:
-      body: I a agut de problèmas amb los camps seguents : 
+      body: 'I a agut de problèmas amb los camps seguents : '
       header:
         one: Impossible d’enregistrar aqueste/a %{model} perque i a %{count} error
         other: Impossible d’enregistrar aqueste/a %{model} perque i a %{count} errors
