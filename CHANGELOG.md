@@ -32,6 +32,9 @@
 - Hindi (hi-IN): Fix grammatical errors and improve translations
 - Kannada (kn): Pluralize 0 and 1 as `one` (CLDR), and show the count in the `one` forms of `distance_in_words`, so 1 day reads "1 ದಿನ" instead of "1 ದಿನಗಳು"
 - Russian (ru): Add the missing password_too_long validation message
+- Dzongkha (dz): Use digits that Rails can read for `precision`, so `number_to_currency`, `number_to_human`, `number_to_human_size` and `number_with_precision` no longer raise
+- Odia (or): Set `number.format.significant` and `number.format.strip_insignificant_zeros` to `false`; the translated value counted as `true`, so 1234.5678 was shown as "1230"
+- Papiamento (pap-AW, pap-CW): Set `number.human.format.significant` and `number.human.format.strip_insignificant_zeros` to `true` instead of a translated word
 
 ## 8.1.2 (2026-12-04)
 - Traditional Chinese (zh-TW): Restore `number.format.round_mode` to `default`; the translated value made every number helper raise `ArgumentError: invalid rounding mode`
