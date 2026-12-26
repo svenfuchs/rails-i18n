@@ -1,5 +1,27 @@
 ## Unreleased
 - Fix constant resolution failure in Welsh pluralization rule
+- Belarusian (be): Put a space before the percent sign
+- Czech (cs): Put a space before the percent sign
+- German (Austria) (de-AT): Put a space before the percent sign
+- Finnish (fi): Put a space before the percent sign
+- French (fr): Put a space before the percent sign
+- French (Canada) (fr-CA): Put a space before the percent sign
+- French (France) (fr-FR): Put a space before the percent sign
+- Galician (gl): Put a space before the percent sign
+- Croatian (hr): Put a space before the percent sign
+- Luxembourgish (lb): Put a space before the percent sign
+- Lithuanian (lt): Put a space before the percent sign
+- Macedonian (mk): Put a space before the percent sign
+- Norwegian Bokmål (nb): Put a space before the percent sign
+- Norwegian Nynorsk (nn): Put a space before the percent sign
+- Occitan (oc): Fix the percentage format, written as its delimiter, and put a space before the percent sign
+- Occitan (oc): Replace the narrow non-breaking spaces before colons with regular spaces
+- Romanian (ro): Put a space before the percent sign
+- Russian (ru): Put a space before the percent sign
+- Slovak (sk): Put a space before the percent sign
+- Slovenian (sl): Put a space before the percent sign
+- Swedish (Sweden) (sv-SE): Put a space before the percent sign
+- Tatar (tt): Put a space before the percent sign
 
 ## 8.1.2 (2026-12-04)
 - Traditional Chinese (zh-TW): Restore `number.format.round_mode` to `default`; the translated value made every number helper raise `ArgumentError: invalid rounding mode`
