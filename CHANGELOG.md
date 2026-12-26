@@ -1,29 +1,74 @@
 ## Unreleased
+- Fix constant resolution failure in Welsh pluralization rule
+- Belarusian (be): Put a space before the percent sign
+- Czech (cs): Put a space before the percent sign
+- German (Austria) (de-AT): Put a space before the percent sign
+- Finnish (fi): Put a space before the percent sign
+- French (fr): Put a space before the percent sign
+- French (Canada) (fr-CA): Put a space before the percent sign
+- French (France) (fr-FR): Put a space before the percent sign
+- Galician (gl): Put a space before the percent sign
+- Croatian (hr): Put a space before the percent sign
+- Luxembourgish (lb): Put a space before the percent sign
+- Lithuanian (lt): Put a space before the percent sign
+- Macedonian (mk): Put a space before the percent sign
+- Norwegian Bokmål (nb): Put a space before the percent sign
+- Norwegian Nynorsk (nn): Put a space before the percent sign
+- Occitan (oc): Fix the percentage format, written as its delimiter, and put a space before the percent sign
+- Occitan (oc): Replace the narrow non-breaking spaces before colons with regular spaces
+- Romanian (ro): Put a space before the percent sign
+- Russian (ru): Put a space before the percent sign
+- Slovak (sk): Put a space before the percent sign
+- Slovenian (sl): Put a space before the percent sign
+- Swedish (Sweden) (sv-SE): Put a space before the percent sign
+- Tatar (tt): Put a space before the percent sign
+- Marathi (mr-IN): Add missing keys (`datetime.distance_in_words.x_years`, `datetime.relative`, `errors.messages.in`, `errors.messages.model_invalid`, `errors.messages.password_too_long`, `errors.messages.required`, `number.currency.format.negative_format`, `number.format.round_mode`, `number.human.storage_units.units.eb`, `number.human.storage_units.units.pb`, `number.human.storage_units.units.zb`, `number.percentage.format.format`)
+- English (en-AU, en-CY, en-NZ): Use slashes in the default date formats
+- Hungarian (hu): Set `number.format.significant` to `false`
+- Arabic (ar): Correct counted nouns and dual endings in duration and validation messages
 
+## 8.1.2 (2026-12-04)
+- Traditional Chinese (zh-TW): Restore `number.format.round_mode` to `default`; the translated value made every number helper raise `ArgumentError: invalid rounding mode`
+
+## 8.1.1 (2026-12-03)
+- Luxembourgish (lb), Dzongkha (dz): Fix `date.order` to use `:year`, `:month` and `:day`, so `date_select` no longer raises
 - Fix incorrect `ja.number.currency.format.negative_format` definition
+- Polish (pl): Keep both decimals in currency amounts
 - Fix constant resolution failures when rules are evaluated in another scope
 - Make Arabic and Lithuanian pluralization faster
+- Slovenian (sl): Put the currency unit after the amount
 - Update to Rails 8.1.x, and run `thor locales:normalize_from_rails`
 - English: Add missing keys
+- Romanian (ro): Use `.` as the percentage delimiter, since `,` is the decimal separator
 - English (en-GB): Use slashes in the default date format
 - Spanish: Add missing keys
+- Czech (cs): Use lowercase day names, and month names in the genitive case used in dates
 - Portuguese: Add missing keys
 - Traditional Chinese (zh-TW): Add missing keys (`datetime.relative`, `errors.messages.in`, `errors.messages.password_too_long`, `number.currency.format.negative_format`, `number.format.round_mode`, storage units) and update translations
+- Slovak (sk): Use lowercase day names, and month names in the genitive case used in dates
 - Translate ordinals: (nl, nl-NL, nl-BE)
 - English (en, en-\*): Add new key (`datetime.relative`, see rails/rails#55405)
+- Greek (el, el-CY): Use month names in the genitive case used in dates
 - German (de, de-\*): Add new key (`datetime.relative`, see rails/rails#55405)
 - Portuguese (pt, pt-\*): Add new key (`datetime.relative`, see rails/rails#55405)
+- Ukrainian (uk): Use lowercase month names
 - Spanish (es, es-\*): Add new key (`datetime.relative`, see rails/rails#55405)
 - Dutch (nl): Add missing key (`number.currency.format.negative_format`)
+- Portuguese (pt): Remove the `h` and `hs` suffixes from time formats
 - Hungarian (hu): Add delimiter (space) to currency
+- Bulgarian (bg): End the long date format with "г."
 - Welsh (cy): Corrections for strings containing 'two'
 - Welsh (cy): restore pluralization from 7.0.5 since locale was re-added in 7.0.9
 - Scottish Gaelic (gd): Remove duplicate `one` key from `datetime.distance_in_words.less_than_x_minutes`
+- Czech (cs): Separate thousands with a space in numbers, as currency amounts already do
+- Latvian (lv): Separate thousands with a space
+- Danish (da): Put the currency unit after the amount
+- Romanian (ro): Use `.` as the `number_to_human` delimiter, since `,` is the decimal separator
 - German (de-AT, de-CH, de-DE): Add missing key (`errors.messages.in`)
 - Turkish (tr): Add missing keys (`datetime.relative`, `errors.messages.in`, `errors.messages.password_too_long`, `number.currency.format.negative_format`, `number.format.round_mode`, storage units)
 - Add missing require of `bigdecimal/util` before use of `Numeric#to_d` in one/few/other rule used for `bs`, `hr` and `sr` #1188
 - Icelandic (is): Pluralize 21, 31, 101, … as `one`, like 1 (CLDR)
-- Arabic (ar): Correct counted nouns and dual endings in duration and validation messages
+- Macedonian (mk): Pluralize 111, 211, 1011, … as `other`, like 11 (CLDR)
 
 ## 8.1.0 (2025-11-24)
 
