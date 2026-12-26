@@ -112,6 +112,7 @@ describe 'Pluralization rule for' do
 
   describe 'Hebrew', :locale => :he do
     it_behaves_like 'an ordinary pluralization rule'
+    it_behaves_like 'one-two-other forms language'
   end
 
   describe 'Hindi', :locale => :hi do
@@ -163,7 +164,7 @@ describe 'Pluralization rule for' do
 
   describe 'Kannada', :locale => :kn do
     it_behaves_like 'an ordinary pluralization rule'
-    it_behaves_like 'other form language'
+    it_behaves_like 'one(with zero)-other forms language'
   end
 
   describe 'Kazakh', :locale => :kk do
