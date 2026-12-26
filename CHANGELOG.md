@@ -1,4 +1,5 @@
 ## Unreleased
+- Arabic (ar): Mention the field name only once in `errors.messages.confirmation`
 - Fix constant resolution failure in Welsh pluralization rule
 - Belarusian (be): Put a space before the percent sign
 - Czech (cs): Put a space before the percent sign
