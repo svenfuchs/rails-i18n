@@ -25,6 +25,7 @@
 - Marathi (mr-IN): Add missing keys (`datetime.distance_in_words.x_years`, `datetime.relative`, `errors.messages.in`, `errors.messages.model_invalid`, `errors.messages.password_too_long`, `errors.messages.required`, `number.currency.format.negative_format`, `number.format.round_mode`, `number.human.storage_units.units.eb`, `number.human.storage_units.units.pb`, `number.human.storage_units.units.zb`, `number.percentage.format.format`)
 - English (en-AU, en-CY, en-NZ): Use slashes in the default date formats
 - Hungarian (hu): Set `number.format.significant` to `false`
+- Arabic (ar): Correct counted nouns and dual endings in duration and validation messages
 
 ## 8.1.2 (2026-12-04)
 - Traditional Chinese (zh-TW): Restore `number.format.round_mode` to `default`; the translated value made every number helper raise `ArgumentError: invalid rounding mode`
