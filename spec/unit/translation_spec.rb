@@ -23,6 +23,17 @@ Dir.glob('rails/locale/*.yml') do |locale_file|
       delimiter = YAML.load_file(locale_file).values.first.dig('number', 'percentage', 'format', 'delimiter')
       delimiter.to_s.should_not include('%n')
     end
+
+    it 'does not translate the number settings that Rails reads as integers or booleans' do
+      number = YAML.load_file(locale_file).values.first['number'] || {}
+      formats = [number['format'], *number.values.grep(Hash).map { |section| section['format'] }].grep(Hash)
+
+      formats.each do |format|
+        [Integer, NilClass].should include(format['precision'].class)
+        [true, false, nil].should include(format['significant'])
+        [true, false, nil].should include(format['strip_insignificant_zeros'])
+      end
+    end
   end
 end
 

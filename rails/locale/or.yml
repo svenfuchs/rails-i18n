@@ -149,8 +149,8 @@ or:
       delimiter: ","
       precision: 3
       separator: "."
-      significant: ମିଥ୍ଯା
-      strip_insignificant_zeros: ମିଥ୍ଯା
+      significant: false
+      strip_insignificant_zeros: false
     human:
       decimal_units:
         format: "%n %u"

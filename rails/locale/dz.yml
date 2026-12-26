@@ -154,14 +154,14 @@ dz:
       format:
         delimiter: ","
         format: "%u%n"
-        precision: ༢
+        precision: 2
         separator: "."
         significant: false
         strip_insignificant_zeros: false
         unit: "$"
     format:
       delimiter: ","
-      precision: ༣
+      precision: 3
       separator: "."
       significant: false
       strip_insignificant_zeros: false
@@ -177,7 +177,7 @@ dz:
           unit: ''
       format:
         delimiter: ''
-        precision: ༣
+        precision: 3
         significant: true
         strip_insignificant_zeros: true
       storage_units:
