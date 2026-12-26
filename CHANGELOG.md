@@ -1,6 +1,37 @@
 ## Unreleased
-
+- Fix constant resolution failure in Welsh pluralization rule
+- Belarusian (be): Put a space before the percent sign
+- Czech (cs): Put a space before the percent sign
+- German (Austria) (de-AT): Put a space before the percent sign
+- Finnish (fi): Put a space before the percent sign
+- French (fr): Put a space before the percent sign
+- French (Canada) (fr-CA): Put a space before the percent sign
+- French (France) (fr-FR): Put a space before the percent sign
+- Galician (gl): Put a space before the percent sign
+- Croatian (hr): Put a space before the percent sign
+- Luxembourgish (lb): Put a space before the percent sign
+- Lithuanian (lt): Put a space before the percent sign
+- Macedonian (mk): Put a space before the percent sign
+- Norwegian Bokmål (nb): Put a space before the percent sign
+- Norwegian Nynorsk (nn): Put a space before the percent sign
+- Occitan (oc): Fix the percentage format, written as its delimiter, and put a space before the percent sign
+- Occitan (oc): Replace the narrow non-breaking spaces before colons with regular spaces
+- Romanian (ro): Put a space before the percent sign
+- Russian (ru): Put a space before the percent sign
+- Slovak (sk): Put a space before the percent sign
+- Slovenian (sl): Put a space before the percent sign
+- Swedish (Sweden) (sv-SE): Put a space before the percent sign
+- Tatar (tt): Put a space before the percent sign
+- Marathi (mr-IN): Add missing keys (`datetime.distance_in_words.x_years`, `datetime.relative`, `errors.messages.in`, `errors.messages.model_invalid`, `errors.messages.password_too_long`, `errors.messages.required`, `number.currency.format.negative_format`, `number.format.round_mode`, `number.human.storage_units.units.eb`, `number.human.storage_units.units.pb`, `number.human.storage_units.units.zb`, `number.percentage.format.format`)
+- English (en-AU, en-CY, en-NZ): Use slashes in the default date formats
+- Hungarian (hu): Set `number.format.significant` to `false`
+- Arabic (ar): Correct counted nouns and dual endings in duration and validation messages
 - Hebrew (he): Pluralize 2 as `two`, as in CLDR, and use the dual forms (e.g. `יומיים`, `שנתיים`)
+
+## 8.1.2 (2026-12-04)
+- Traditional Chinese (zh-TW): Restore `number.format.round_mode` to `default`; the translated value made every number helper raise `ArgumentError: invalid rounding mode`
+
+## 8.1.1 (2026-12-03)
 - Luxembourgish (lb), Dzongkha (dz): Fix `date.order` to use `:year`, `:month` and `:day`, so `date_select` no longer raises
 - Fix incorrect `ja.number.currency.format.negative_format` definition
 - Polish (pl): Keep both decimals in currency amounts
@@ -39,6 +70,7 @@
 - Add missing require of `bigdecimal/util` before use of `Numeric#to_d` in one/few/other rule used for `bs`, `hr` and `sr` #1188
 - Icelandic (is): Pluralize 21, 31, 101, … as `one`, like 1 (CLDR)
 - Macedonian (mk): Pluralize 111, 211, 1011, … as `other`, like 11 (CLDR)
+- Romanian (ro): Add "de" to `other` plural forms ("20 de zile"), pluralize fractions as `few` (CLDR), and fix swapped `even`/`odd` messages
 
 ## 8.1.0 (2025-11-24)
 
