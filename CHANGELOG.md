@@ -26,6 +26,7 @@
 - English (en-AU, en-CY, en-NZ): Use slashes in the default date formats
 - Hungarian (hu): Set `number.format.significant` to `false`
 - Arabic (ar): Correct counted nouns and dual endings in duration and validation messages
+- Hebrew (he): Pluralize 2 as `two`, as in CLDR, and use the dual forms (e.g. `יומיים`, `שנתיים`)
 
 ## 8.1.2 (2026-12-04)
 - Traditional Chinese (zh-TW): Restore `number.format.round_mode` to `default`; the translated value made every number helper raise `ArgumentError: invalid rounding mode`
