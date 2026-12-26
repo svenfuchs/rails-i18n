@@ -155,7 +155,7 @@ sl:
     currency:
       format:
         delimiter: "."
-        format: "%u%n"
+        format: "%n %u"
         precision: 2
         separator: ","
         significant: false
@@ -192,6 +192,7 @@ sl:
     percentage:
       format:
         delimiter: ''
+        format: "%n %"
     precision:
       format:
         delimiter: ''
