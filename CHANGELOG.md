@@ -1,4 +1,5 @@
 ## Unreleased
+- Afrikaans (af), Belarusian (be), English (en-ZA), Macedonian (mk), Serbian (sr): Use the same decimal separator for numbers and currency amounts, as in CLDR
 - Arabic (ar): Mention the field name only once in `errors.messages.confirmation`
 - Fix constant resolution failure in Welsh pluralization rule
 - Belarusian (be): Put a space before the percent sign
