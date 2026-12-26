@@ -1,4 +1,4 @@
-# Used for Cornish, Inari Sami, Inuktitut, Lule Sami, Nama, Northern Sami,
+# Used for Cornish, Hebrew, Inari Sami, Inuktitut, Lule Sami, Nama, Northern Sami,
 # Sami Language, Skolt Sami, Southern Sami.
 
 module RailsI18n
