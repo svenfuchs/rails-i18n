@@ -1,4 +1,5 @@
 ## Unreleased
+- Use the absolute count to select plural forms in the OneOther and EastSlavic rules
 - Arabic (ar): Mention the field name only once in `errors.messages.confirmation`
 - Fix constant resolution failure in Welsh pluralization rule
 - Belarusian (be): Put a space before the percent sign

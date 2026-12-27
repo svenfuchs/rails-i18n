@@ -4,19 +4,19 @@ shared_examples 'East Slavic' do
     plural_keys.should include(:one, :few, :many, :other)
   end
 
-  [1, 21, 51, 71, 101, 1_031].each do |count|
+  [-21, -1, 1, 21, 51, 71, 101, 1_031].each do |count|
     it "detects that #{count.inspect} in category 'one'" do
       rule.call(count).should == :one
     end
   end
 
-  [2, 3, 4, 22, 23, 24, 92, 93, 94].each do |count|
+  [-22, -4, 2, 3, 4, 22, 23, 24, 92, 93, 94].each do |count|
     it "detects that #{count.inspect} in category 'few'" do
       rule.call(count).should == :few
     end
   end
 
-  [0, 5, 8, 10, 11, 18, 20, 25, 27, 30, 35, 38, 40].each do |count|
+  [-14, -11, 0, 5, 8, 10, 11, 18, 20, 25, 27, 30, 35, 38, 40].each do |count|
     it "detects that #{count.inspect} in category 'many'" do
       rule.call(count).should == :many
     end

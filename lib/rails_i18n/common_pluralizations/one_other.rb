@@ -4,7 +4,7 @@ module RailsI18n
   module Pluralization
     module OneOther
       def self.rule
-        lambda { |n| n == 1 ? :one : :other }
+        lambda { |n| n.is_a?(Numeric) && n.abs == 1 ? :one : :other }
       end
 
       def self.with_locale(locale)
