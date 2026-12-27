@@ -97,7 +97,7 @@ gl:
       confirmation: non coincide coa confirmación
       empty: non pode estar baleiro
       equal_to: debe ser igual a %{count}
-      even: debe ser impar
+      even: debe ser par
       exclusion: xa existe
       greater_than: debe ser maior que %{count}
       greater_than_or_equal_to: debe ser maior ou igual que %{count}
@@ -106,7 +106,7 @@ gl:
       less_than: debe ser menor que %{count}
       less_than_or_equal_to: debe ser menor ou igual que %{count}
       not_a_number: non é un número
-      odd: debe ser par
+      odd: debe ser impar
       taken: non está dispoñible
       too_long: é demasiado longo (non máis de %{count} carácteres)
       too_short: é demasiado curto (non menos de %{count} carácteres)
