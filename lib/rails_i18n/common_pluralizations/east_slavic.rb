@@ -15,6 +15,7 @@ module RailsI18n
         lambda do |n|
           return :other unless n.is_a?(Numeric)
 
+          n = n.abs
           mod10 = n % 10
           mod100 = n % 100
 

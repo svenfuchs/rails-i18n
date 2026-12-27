@@ -63,6 +63,8 @@ The possible module names:
 
 Setting `enabled_modules` will restrict the gem's loaded features to only the specific types.
 
+The OneOther and EastSlavic pluralization rules use the absolute value of a count to choose a plural form. For example, English uses the same form for `-1` and `1`. The number in the translated message keeps its sign.
+
 ### Available locales
 
 `rails-i18n` gem initially loads all available locale files, pluralization and transliteration rules. This default behaviour can be changed. If you specify in `config/environments/*` the locales which have to be loaded via `I18n.available_locales` option:
