@@ -111,7 +111,7 @@ tt:
       confirmation: "%{attribute} читнең мәгнәсе белән тигез түгел"
       empty: буш була алмый
       equal_to: мәгнәсе %{count} була гына ала
-      even: так кына була ала
+      even: җөп кенә була ала
       exclusion: резервта саклау дигән әһәмияте бар
       greater_than: "%{count} мәгнәсеннән зур була ала"
       greater_than_or_equal_to: "%{count} мәгнәсеннән зур яки тигез була ала"
@@ -121,7 +121,7 @@ tt:
       less_than_or_equal_to: "%{count} мәгнәсеннән азрак яки тигез була ала"
       not_a_number: сан тугел
       not_an_integer: бөтен сан түгел
-      odd: җөп кенә була ала
+      odd: так кына була ала
       other_than: "%{count} мәгнәсеннән икенче булырга тиеш"
       present: буш булырга тиеш
       taken: бар инде
