@@ -74,6 +74,7 @@ vi:
       x_minutes: "%{count} phút"
       x_days: "%{count} ngày"
       x_months: "%{count} tháng"
+      x_years: "%{count} năm"
     prompts:
       second: Giây
       minute: Phút
@@ -81,18 +82,22 @@ vi:
       day: Ngày
       month: Tháng
       year: Năm
+    relative:
+      future: "%{time} nữa"
+      past: "%{time} trước"
   errors:
     format: "%{attribute} %{message}"
     messages:
       accepted: phải được đồng ý
       blank: không thể để trắng
-      confirmation: không khớp với xác nhận
+      confirmation: không khớp với %{attribute}
       empty: không thể rỗng
       equal_to: phải bằng %{count}
       even: phải là số chẵn
       exclusion: đã được giành trước
       greater_than: phải lớn hơn %{count}
       greater_than_or_equal_to: phải lớn hơn hoặc bằng %{count}
+      in: phải nằm trong khoảng %{count}
       inclusion: không có trong danh sách
       invalid: không hợp lệ
       less_than: phải nhỏ hơn %{count}
@@ -101,6 +106,7 @@ vi:
       not_an_integer: phải là một số nguyên
       odd: phải là số lẻ
       other_than: cần phải khác %{count}
+      password_too_long: quá dài
       present: cần phải để trắng
       taken: đã tồn tại
       too_long: quá dài (tối đa %{count} ký tự)
@@ -122,6 +128,7 @@ vi:
       format:
         delimiter: "."
         format: "%n %u"
+        negative_format: "-%n %u"
         precision: 0
         separator: ","
         significant: false
@@ -130,6 +137,7 @@ vi:
     format:
       delimiter: "."
       precision: 3
+      round_mode: default
       separator: ","
       significant: false
       strip_insignificant_zeros: false
@@ -154,10 +162,13 @@ vi:
           byte:
             one: Byte
             other: Byte
+          eb: EB
           gb: GB
           kb: KB
           mb: MB
+          pb: PB
           tb: TB
+          zb: ZB
     percentage:
       format:
         delimiter: ''
