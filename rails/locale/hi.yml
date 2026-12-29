@@ -156,10 +156,10 @@ hi:
         format: "%n %u"
         units:
           billion: अरब
-          million: दस करोड़
-          quadrillion: करोड़ शंख
+          million: मिलियन
+          quadrillion: क्वाड्रिलियन
           thousand: हज़ार
-          trillion: खरब
+          trillion: ट्रिलियन
           unit: ''
       format:
         delimiter: ''
