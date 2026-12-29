@@ -76,6 +76,8 @@ so:
         one: ku dhowaad %{count} sannad
         other: ku dhowaad %{count} sannadood
       half_a_minute: nus daqiiqo
+      # CLDR uses "ilbiriqsi" for both counts in less_than_x_seconds
+      # and x_seconds.
       less_than_x_seconds:
         one: wax ka yar %{count} ilbiriqsi
         other: wax ka yar %{count} ilbiriqsi
@@ -136,6 +138,7 @@ so:
       present: waa in la banneeyaa
       required: waa loo baahan yahay
       taken: hore ayaa loo isticmaalay
+      # Somali uses "xaraf" after a number, as in "laba xaraf" (two letters).
       too_long:
         one: kama badnaan karo %{count} xaraf
         other: kama badnaan karo %{count} xaraf
