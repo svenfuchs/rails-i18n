@@ -157,6 +157,11 @@ shared_examples "Ukrainian transliteration" do
     t("ці 'треба' залишити").should == "tsi 'treba' zalyshyty"
   end
 
+  it "properly transliterates the modifier apostrophe (U+02BC)" do
+    t('дʼАрк').should == 'dArk'
+    t('Подвірʼя').should == 'Podviria'
+  end
+
   it "properly transliterates 'Єє'" do
     t('Єнакієве').should == 'Yenakiieve'
     t('євродолар').should == 'yevrodolar'

@@ -50,9 +50,9 @@ module RailsI18n
                 letter?(behind) ? 'ia' : 'ya'
               when 'Я'
                 letter?(behind) ? lookahead_upcase('IA') : lookahead_upcase('YA')
-              when "'"
+              when "'", 'ʼ'
                 # remove apostrophe inside a word
-                letter?(behind) && letter?(ahead) ? '' : "'"
+                letter?(behind) && letter?(ahead) ? '' : char
               else
                 straight_lookup[char] || char
               end
@@ -84,7 +84,7 @@ module RailsI18n
         end
 
         def letter_regexp
-          @letter_regexp ||= /[а-яґєіїА-ЯҐЄІЇ'’]/
+          @letter_regexp ||= /[а-яґєіїА-ЯҐЄІЇ'’ʼ]/
         end
 
         def lookahead_upcase(word)

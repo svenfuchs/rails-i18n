@@ -1,4 +1,5 @@
 ## Unreleased
+- Ukrainian (uk): Handle the modifier letter apostrophe (U+02BC) like `'`, dropping it inside a Cyrillic word
 - Arabic (ar): Mention the field name only once in `errors.messages.confirmation`
 - Fix constant resolution failure in Welsh pluralization rule
 - Belarusian (be): Put a space before the percent sign
