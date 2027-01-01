@@ -50,9 +50,9 @@ bn:
     - নভেম্বর
     - ডিসেম্বর
     order:
-    - :year
-    - :month
     - :day
+    - :month
+    - :year
   datetime:
     distance_in_words:
       about_x_hours:
