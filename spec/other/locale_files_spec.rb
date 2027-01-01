@@ -28,6 +28,16 @@ describe "Locale files" do
     expect(invalid.map { |file| File.basename(file) }).to be_empty
   end
 
+  # date_select shows its fields in this order
+  it "date.order should be day, month, year in locales that write dates day first" do
+    locales = %w[bn cy en-AU en-GB en-IE en-IN en-NZ lb]
+    wrong = locales.reject do |locale|
+      file = File.expand_path("../../../rails/locale/#{locale}.yml", __FILE__)
+      YAML.unsafe_load_file(file).values.first.dig('date', 'order').map(&:to_sym) == [:day, :month, :year]
+    end
+    expect(wrong).to be_empty
+  end
+
   # number.format.round_mode is passed to BigDecimal#round, which raises on
   # anything but its own mode names, so it must never be translated
   it "number.format.round_mode should be a BigDecimal rounding mode" do

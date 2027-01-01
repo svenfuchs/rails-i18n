@@ -1,4 +1,5 @@
 ## Unreleased
+- Bangla (bn), Welsh (cy), English (en-AU, en-IN, en-NZ), Luxembourgish (lb): Fix `date.order` to day, month, year, so `date_select` shows its fields in the order the locale writes dates
 - Arabic (ar): Mention the field name only once in `errors.messages.confirmation`
 - Fix constant resolution failure in Welsh pluralization rule
 - Belarusian (be): Put a space before the percent sign
