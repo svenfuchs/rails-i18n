@@ -32,6 +32,7 @@
 - Hindi (hi-IN): Fix grammatical errors and improve translations
 - Kannada (kn): Pluralize 0 and 1 as `one` (CLDR), and show the count in the `one` forms of `distance_in_words`, so 1 day reads "1 ದಿನ" instead of "1 ದಿನಗಳು"
 - Russian (ru): Add the missing password_too_long validation message
+- Hebrew (he): Add missing keys (`activerecord.errors.messages.restrict_dependent_destroy`, `datetime.distance_in_words.x_years`, `datetime.relative`, `errors.messages.in`, `errors.messages.other_than`, `errors.messages.password_too_long`, `errors.messages.present`, `number.currency.format.negative_format`, `number.format.round_mode`, `number.human.storage_units.units.eb`, `number.human.storage_units.units.pb`, `number.human.storage_units.units.zb`, `number.percentage.format.format`)
 
 ## 8.1.2 (2026-12-04)
 - Traditional Chinese (zh-TW): Restore `number.format.round_mode` to `default`; the translated value made every number helper raise `ArgumentError: invalid rounding mode`
