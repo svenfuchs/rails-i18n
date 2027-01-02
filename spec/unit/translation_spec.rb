@@ -14,6 +14,11 @@ Dir.glob('rails/locale/*.yml') do |locale_file|
     it { should_not have_legacy_interpolations }
     it { locale_file.should be_a_subset_of('rails/locale/en.yml') }
 
+    it 'interpolates the number in the percentage format' do
+      format = YAML.load_file(locale_file).values.first.dig('number', 'percentage', 'format', 'format')
+      format.should include('%n') if format
+    end
+
     # These two matchers are to cope with irregular key names that
     # are found in Rails 5.x.
     it { should_not have_missing_particular_pluralization_keys }
