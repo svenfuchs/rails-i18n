@@ -60,26 +60,26 @@ kn:
   datetime:
     distance_in_words:
       about_x_hours:
-        one: ಸುಮಾರು ಒಂದು ಗಂಟೆ
+        one: ಸುಮಾರು %{count} ಗಂಟೆ
         other: ಸುಮಾರು %{count} ಗಂಟೆಗಳು
       about_x_months:
-        one: ಸುಮಾರು ಒಂದು ತಿಂಗಳು
+        one: ಸುಮಾರು %{count} ತಿಂಗಳು
         other: ಸುಮಾರು %{count} ತಿಂಗಳುಗಳು
       about_x_years:
-        one: ಸುಮಾರು ಒಂದು ವರುಷ
+        one: ಸುಮಾರು %{count} ವರುಷ
         other: ಸುಮಾರು %{count} ವರುಷಗಳು
       almost_x_years:
-        one: ಸರಿಸುಮಾರು ಒಂದು ವರುಷ
+        one: ಸರಿಸುಮಾರು %{count} ವರುಷ
         other: ಸರಿಸುಮಾರು %{count} ವರುಷಗಳು
       half_a_minute: ಒಂದು ಅರ್ಧ ನಿಮಿಷ
       less_than_x_seconds:
-        one: ಒಂದು ಸೆಕೆಂಡಿಗೂ ಕಡಿಮೆ
+        one: "%{count} ಸೆಕೆಂಡಿಗಿಂತ ಕಡಿಮೆ"
         other: "%{count} ಸೆಕೆಂಡಿಗಿಂತ ಕಡಿಮೆ"
       less_than_x_minutes:
-        one: ಒಂದು ನಿಮಿಷಕ್ಕೂ ಕಡಿಮೆ
+        one: "%{count} ನಿಮಿಷಕ್ಕಿಂತ ಕಡಿಮೆ"
         other: "%{count} ನಿಮಿಷಕ್ಕಿಂತ ಕಡಿಮೆ"
       over_x_years:
-        one: ಒಂದು ವರುಷಕ್ಕಿಂತ ಹೆಚ್ಚು
+        one: "%{count} ವರುಷಕ್ಕಿಂತ ಹೆಚ್ಚು"
         other: "%{count} ವರುಷಗಳಿಗಿಂತ ಹೆಚ್ಚು"
       x_seconds:
         one: "%{count} ಸೆಕೆಂಡ್"
@@ -155,11 +155,11 @@ kn:
       decimal_units:
         format: "%n %u"
         units:
-          billion: ಲಕ್ಷಕೋಟಿ
+          billion: ಶತಕೋಟಿ
           million: ದಶಲಕ್ಷ
           quadrillion: ಪದ್ಮ
           thousand: ಸಾವಿರ
-          trillion: ನೀಲ್
+          trillion: ಲಕ್ಷಕೋಟಿ
           unit: ''
       format:
         delimiter: ''
