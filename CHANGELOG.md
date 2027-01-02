@@ -1,6 +1,7 @@
 ## Unreleased
 - Arabic (ar): Mention the field name only once in `errors.messages.confirmation`
 - Fix constant resolution failure in Welsh pluralization rule
+- Arabic (ar): Add missing keys (`datetime.distance_in_words.x_years`, `datetime.relative`, `errors.messages.in`, `errors.messages.password_too_long`, `number.currency.format.negative_format`, `number.format.round_mode`, storage units)
 - Belarusian (be): Put a space before the percent sign
 - Czech (cs): Put a space before the percent sign
 - German (Austria) (de-AT): Put a space before the percent sign
